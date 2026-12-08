@@ -28,6 +28,7 @@ test('fridge keeps its size, scrolls food and supports image-only editing',async
  const root=a.page.locator('#my-fridge-page'),list=root.locator('[data-stock]');
  await root.locator('.fridge-door-face').click();
  await expect(root.locator('[data-stock-view="list"]')).toBeEnabled();
+ await expect(root.locator('[data-food-safety]')).toHaveText('Check expiration dates and signs of spoilage before using any food.');
  const before=(await api(a.page,'/api/inventory')).data;
  const foods=(await api(a.page,'/api/ingredients')).data;
  const selected=foods.filter((food:{_id:string})=>!before.some((stock:{ingredient_id:string})=>stock.ingredient_id===food._id)).slice(0,40);
@@ -41,6 +42,7 @@ test('fridge keeps its size, scrolls food and supports image-only editing',async
   await list.evaluate(el=>el.scrollTop=180);
   const liveRefresh=a.page.waitForResponse(response=>new URL(response.url()).pathname==='/api/inventory'&&response.request().method()==='GET',{timeout:15000});await liveRefresh;
   await expect.poll(()=>list.evaluate(el=>el.scrollTop)).toBe(180);
+  await expect(root.locator('[data-food-safety]')).toBeInViewport();
   await root.locator('[data-stock-view="icons"]').click();
   await expect(list.locator('.stock-icon-button')).toHaveCount(before.length+40);
   await expect(list.locator('.stock-details,.stock-controls')).toHaveCount(0);

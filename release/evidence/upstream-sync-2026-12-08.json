@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-08",
+  "timezone": "America/Chicago",
+  "upstream_commit": "f19948309555e7c0eac8a029246d66dfb0fc3bdd",
+  "upstream_baseline": "9f1e1642520b6932604cb4553db0c742e2dd3e7a",
+  "cloud_commit": "7f0ebfd5b555dee9f60d8c1dbf576c87cf298321",
+  "release_id": "rel_01M9BXV9TWY4EPN4AP0EBEQ7NC",
+  "changes": {
+    "food_safety_reminder": "Synced; fixed above scrollable inventory. No expiration-date tracking or automatic safety judgment.",
+    "friends_notifications": "Upstream behavior already implemented; parity confirmed by two-account regression."
+  },
+  "checks": {
+    "typecheck": "passed",
+    "unit_tests": 38,
+    "local_browser_tests": 2,
+    "local_seconds": 21.0,
+    "production_browser_tests": 3,
+    "production_seconds": 18.8,
+    "health": {
+      "status": "ok",
+      "database": "DeepSpace Durable Object SQLite",
+      "lookup_protocol": "lookup-v1"
+    },
+    "source_files": 364
+  },
+  "scope": [
+    "First local attempt hit cold-start timeout; reported local result is the successful rerun after readiness.",
+    "No paid provider tests were run for this UI change. Earlier full-functional evidence retains its original release ID.",
+    "No data migration or changes to authentication, inventory transactions or price lookup logic."
+  ]
+}
