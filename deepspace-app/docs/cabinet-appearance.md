@@ -4,7 +4,7 @@
 
 Verified: November 22, 2026 (America/Chicago).
 
-- Live: https://friends-fridge-jianghui.app.space
+- Live: Deployment URL supplied privately in the application portal
 - Release: `rel_01M81YR8QQAJC74XN3PQX9BD25`
 - Authoritative cloud source: branch `fridge-cabinet-3d`, commit `c3a65e48439da24f684a8b3af6ea46ba80c8a4e3`.
 - Business baseline: stable release source `ae551906`. This release changes appearance and upload copy only. Pending data-plane upgrades remain on the migration branch and are not included in this live release.

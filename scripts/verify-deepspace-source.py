@@ -3,10 +3,12 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import subprocess
 import sys
 import time
 import urllib.request
+from urllib.parse import urlparse
 from pathlib import Path
 
 
@@ -44,7 +46,16 @@ def main() -> int:
         return 1
     print(f"Verified {len(expected)} app files against DeepSpace commit {manifest['cloud_commit']}.")
     if args.live:
-        origin = manifest['live_url'].rstrip('/')
+        origin = os.environ.get('FRIDGE_LIVE_URL', '').strip()
+        private_links = repo / '.local/submission-links.json'
+        if not origin and private_links.is_file():
+            origin = json.loads(private_links.read_text(encoding='utf-8')).get('live_url', '')
+        if not isinstance(origin, str) or not origin:
+            raise ValueError('--live requires FRIDGE_LIVE_URL or a local .local/submission-links.json containing live_url.')
+        parsed = urlparse(origin)
+        if parsed.scheme != 'https' or not parsed.netloc or parsed.username or parsed.password or parsed.query or parsed.fragment or parsed.path not in ('', '/'):
+            raise ValueError('The private live URL must be an HTTPS origin without credentials, path, query or fragment.')
+        origin = origin.rstrip('/')
 
         def fetch(path: str) -> dict:
             request = urllib.request.Request(origin + path + '?verify=' + str(time.time_ns()), headers={'Cache-Control': 'no-cache', 'User-Agent': 'FriendsFridge-ReleaseVerifier/1.0'})

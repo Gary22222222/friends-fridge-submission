@@ -2,7 +2,7 @@
 
 Verified November 22, 2026 (America/Chicago).
 
-Live: https://friends-fridge-jianghui.app.space
+Live: Deployment URL supplied privately in the application portal
 Release: `rel_01M826EWBX71FKPHY9YP03TH9X`
 Authoritative cloud source: `eb116a82b8cbdfec6b82e3359a406dd25930c505`, branch `fridge-cabinet-3d`.
 The GitHub migration copy also retains earlier pending upgrades; that does not make those upgrades live.

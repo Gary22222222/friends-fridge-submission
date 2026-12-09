@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-08",
+  "change": "Removed the actual deployment URL from current public documents and release metadata. The portal receives the URL separately.",
+  "cloud_commit": "697f2babfeb58cf36270a14d03aefe5402addc2f",
+  "release_id": "rel_01M9C57D2E23DM34D4S8NMD0WG",
+  "checks": {
+    "cloud_worktree": "clean",
+    "deployment": "edge and data plane confirmed",
+    "health": {
+      "status": "ok",
+      "database": "DeepSpace Durable Object SQLite",
+      "lookup_protocol": "lookup-v1"
+    },
+    "app_files": 364,
+    "private_configuration": "Git-ignored local file; not included in snapshot"
+  },
+  "scope": "Documentation and verification configuration only. Business behavior, access controls, billing and historical test records unchanged. Existing public links/history are not revoked."
+}

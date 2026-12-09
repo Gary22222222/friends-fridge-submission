@@ -3,7 +3,6 @@
   "timezone": "America/Chicago",
   "release_id": "rel_01M826EWBX71FKPHY9YP03TH9X",
   "cloud_source_commit": "eb116a82b8cbdfec6b82e3359a406dd25930c505",
-  "live_url": "https://friends-fridge-jianghui.app.space",
   "checks": {
     "cloud_typecheck_and_unit": 29,
     "migration_copy_typecheck_and_unit": 37,
@@ -110,5 +109,6 @@
     },
     "checked_at": "2026-11-22T17:58:48.886Z"
   },
-  "note": "Actual retrieved public online prices at the recorded time, not a promise of later availability or delivery eligibility. QA recipe deleted and prior test inventory restored."
+  "note": "Actual retrieved public online prices at the recorded time, not a promise of later availability or delivery eligibility. QA recipe deleted and prior test inventory restored.",
+  "deployment_url_policy": "Supplied privately; omitted from public evidence."
 }

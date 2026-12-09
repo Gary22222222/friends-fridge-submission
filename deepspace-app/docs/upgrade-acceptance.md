@@ -4,7 +4,7 @@
 
 ## 当前发布与源码
 
-- 在线地址：[Friend’s Fridge](https://friends-fridge-jianghui.app.space)。
+- 在线地址：Friend’s Fridge (deployment URL supplied privately)。
 - 提交分支：[main](https://github.com/Gary22222222/friends-fridge-submission/tree/main)，运行目录为 `deepspace-app/`。
 - 精确云源码提交、发布 ID、平台发布标记及全部应用文件校验值：提交仓库根目录 `release/deepspace.json`。
 - 从提交仓库根目录运行 `python scripts/verify-deepspace-source.py --live`，检查源码逐文件一致性、线上发布标记和健康状态。

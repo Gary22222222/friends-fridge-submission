@@ -2,9 +2,7 @@
 
 Repository: https://github.com/Gary22222222/friends-fridge-submission
 
-Live app: https://friends-fridge-jianghui.app.space
-
-Start there for installation, source review and tests.
+Installation, source review and test instructions: [application README](deepspace-app/README.md).
 DeepSpace is the sole deployment authority; this branch contains an exact
 application snapshot of the cloud source commit recorded in
 [`release/deepspace.json`](release/deepspace.json).
@@ -21,6 +19,9 @@ python scripts/verify-deepspace-source.py --live
 
 The first command detects missing, extra or changed app files. The second also
 checks the platform's public release stamp and the app's database/lookup health.
+For the online check, provide `FRIDGE_LIVE_URL` or a local, Git-ignored
+`.local/submission-links.json` containing `live_url`. The deployment URL is
+provided separately in the application portal and is not published here.
 The manifest is outside the app directory so its release metadata does not
 change the source bytes being verified. Production results are in
 [`release/evidence/verification.json`](release/evidence/verification.json).

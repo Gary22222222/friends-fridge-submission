@@ -1,7 +1,7 @@
 # Verified deployment
 
 - Verified on November 21, 2026.
-- Live: https://friends-fridge-jianghui.app.space
+- Live: Deployment URL supplied privately in the application portal
 - App: `app_01M7T9Z1CJZANYFXBFTZ2M1FQM` (the existing MemoryFlow identity).
 - Release: `rel_01M7ZSV4BHPEDWC176A8JM3VEV`.
 - Authoritative DeepSpace source commit: `408590fee7`.
@@ -54,7 +54,7 @@ to production. Native sign-in asks each person to choose their app username.
 ```sh
 # Requires two usable native test accounts in the local CLI store.
 # Set FRIDGE_VISION_LIVE=1 only to include the small paid image test.
-FRIDGE_TEST_URL=https://friends-fridge-jianghui.app.space \
+FRIDGE_TEST_URL="$APP_URL" \
   npx playwright test --config tests/playwright.config.ts --workers 2
 ```
 

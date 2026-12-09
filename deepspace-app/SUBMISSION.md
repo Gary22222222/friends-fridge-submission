@@ -2,7 +2,7 @@
 
 **Project:** Friend's Fridge
 
-**Live URL:** https://friends-fridge-jianghui.app.space
+**Live URL:** _Paste the URL from your local submission notes into the portal._
 
 **Repository:** https://github.com/Gary22222222/friends-fridge-submission/tree/main
 
